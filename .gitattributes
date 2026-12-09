@@ -1,0 +1,7 @@
+# Preserve the original Python scripts exactly, including their line endings.
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.py -text
+*.md text eol=lf
+*.txt text eol=lf
+*.cmd text eol=crlf

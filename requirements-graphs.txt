@@ -1,0 +1,2 @@
+# Optional vector PDF/SVG plotting helper; no dataset or results are bundled.
+reportlab==4.4.9
